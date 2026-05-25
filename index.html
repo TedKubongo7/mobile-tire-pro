@@ -1,0 +1,1023 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<title>Mobile Tire Pro Calgary — Tires Where You Are. 24/7.</title>
+<meta name="description" content="Family-run mobile tire service in Calgary. Seasonal swaps, flat repair, mount & balance, TPMS, emergency roadside. We come to you, 24/7. Licensed & insured." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #0c0c0d;
+    --bg-2: #131315;
+    --surface: #18181a;
+    --surface-2: #1f1f22;
+    --line: rgba(255,255,255,0.07);
+    --line-strong: rgba(255,255,255,0.14);
+    --text: #f5f5f4;
+    --text-dim: #a8a8a4;
+    --text-mute: #6b6b66;
+    --accent-color: #FF4D2E;
+    --accent-color-dark: #D63A1F;
+    --accent-ink: #ffffff;
+    --radius: 14px;
+    --radius-lg: 22px;
+    --shadow-card: 0 1px 0 rgba(255,255,255,0.04) inset, 0 20px 40px -20px rgba(0,0,0,0.6);
+    --max: 1200px;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+    padding-bottom: 84px;
+  }
+  @media (min-width: 880px) { body { padding-bottom: 0; } }
+
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; cursor: pointer; border: 0; background: none; color: inherit; }
+  img, svg { display: block; max-width: 100%; }
+
+  .display {
+    font-family: 'Archivo', sans-serif;
+    font-weight: 900;
+    letter-spacing: -0.035em;
+    line-height: 0.92;
+    text-wrap: balance;
+  }
+  .eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 500;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+  }
+  .eyebrow .dot {
+    display: inline-block;
+    width: 7px; height: 7px; border-radius: 50%;
+    background: var(--accent-color);
+    margin-right: 8px;
+    transform: translateY(-1px);
+    box-shadow: 0 0 0 4px rgba(255,77,46,0.18);
+    animation: pulse 2.2s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%,100% { box-shadow: 0 0 0 4px rgba(255,77,46,0.18); }
+    50%     { box-shadow: 0 0 0 8px rgba(255,77,46,0.06); }
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 0 22px;
+  }
+  section { padding: 72px 0; position: relative; }
+  @media (min-width: 880px) { section { padding: 110px 0; } }
+
+  .section-head { display: grid; gap: 16px; margin-bottom: 36px; }
+  .section-head h2 { font-size: clamp(34px, 6vw, 56px); margin: 0; }
+  .section-head p { color: var(--text-dim); max-width: 56ch; margin: 0; }
+
+  /* NAV */
+  .nav {
+    position: sticky; top: 0; z-index: 30;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    background: rgba(12,12,13,0.72);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 64px;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-family: 'Archivo'; font-weight: 900; letter-spacing: -0.02em; }
+  .brand .mark {
+    width: 30px; height: 30px; border-radius: 8px;
+    background: var(--accent-color);
+    display: grid; place-items: center;
+    color: var(--accent-ink);
+    font-family: 'Archivo'; font-weight: 900; font-size: 16px;
+    box-shadow: 0 6px 18px -6px rgba(255,77,46,0.6);
+  }
+  .brand-name { font-size: 16px; }
+  .brand-name span { color: var(--accent-color); }
+  .nav-cta {
+    display: none;
+    align-items: center; gap: 8px;
+    padding: 10px 16px;
+    border-radius: 999px;
+    background: var(--accent-color);
+    color: var(--accent-ink);
+    font-weight: 700; font-size: 14px;
+    transition: transform .15s ease, background .15s ease;
+  }
+  .nav-cta:hover { background: var(--accent-color-dark); transform: translateY(-1px); }
+  @media (min-width: 640px) { .nav-cta { display: inline-flex; } }
+
+  .nav-phone-min {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-family: 'Archivo'; font-weight: 800; font-size: 15px;
+  }
+  .nav-phone-min .ring {
+    width: 30px; height: 30px; border-radius: 50%;
+    border: 1px solid var(--line-strong);
+    display: grid; place-items: center;
+    color: var(--accent-color);
+  }
+  @media (min-width: 640px) { .nav-phone-min { display: none; } }
+
+  /* HERO */
+  .hero {
+    padding-top: 56px;
+    padding-bottom: 80px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "";
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(900px 500px at 85% -10%, rgba(255,77,46,0.18), transparent 60%),
+      radial-gradient(700px 400px at 0% 100%, rgba(255,77,46,0.08), transparent 60%);
+    pointer-events: none;
+    z-index: 0;
+  }
+  .hero-grid {
+    position: relative; z-index: 1;
+    display: grid; gap: 44px;
+  }
+  @media (min-width: 980px) {
+    .hero-grid { grid-template-columns: 1.15fr 0.85fr; align-items: center; gap: 60px; }
+  }
+
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 8px 14px 8px 10px;
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    background: rgba(255,255,255,0.03);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text);
+    margin-bottom: 26px;
+  }
+  .hero-badge .live {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: #22c55e;
+    box-shadow: 0 0 0 4px rgba(34,197,94,0.18);
+    animation: pulse-green 2s ease-in-out infinite;
+  }
+  @keyframes pulse-green {
+    0%,100% { box-shadow: 0 0 0 4px rgba(34,197,94,0.18); }
+    50% { box-shadow: 0 0 0 7px rgba(34,197,94,0.05); }
+  }
+  .hero h1 {
+    font-size: clamp(46px, 10.5vw, 104px);
+    margin: 0 0 22px 0;
+  }
+  .hero h1 .accent { color: var(--accent-color); }
+  .hero h1 .stroke {
+    -webkit-text-stroke: 1.5px var(--text);
+    color: transparent;
+  }
+  .hero-sub {
+    font-size: clamp(16px, 1.7vw, 19px);
+    color: var(--text-dim);
+    max-width: 50ch;
+    margin: 0 0 36px 0;
+  }
+
+  .cta-row {
+    display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+  }
+  .btn {
+    display: inline-flex; align-items: center; gap: 12px;
+    padding: 16px 22px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 16px;
+    transition: transform .15s ease, background .15s ease, border-color .15s ease;
+    border: 1px solid transparent;
+    white-space: nowrap;
+  }
+  .btn-primary {
+    background: var(--accent-color);
+    color: var(--accent-ink);
+    box-shadow: 0 10px 30px -10px rgba(255,77,46,0.7);
+  }
+  .btn-primary:hover { background: var(--accent-color-dark); transform: translateY(-2px); }
+  .btn-ghost {
+    border-color: var(--line-strong);
+    color: var(--text);
+  }
+  .btn-ghost:hover { border-color: var(--text); }
+  .btn .icon {
+    width: 20px; height: 20px;
+    display: grid; place-items: center;
+  }
+
+  .hero-trust {
+    display: flex; align-items: center; gap: 16px;
+    margin-top: 26px;
+    color: var(--text-dim);
+    font-size: 13px;
+  }
+  .hero-trust .div { width: 1px; height: 14px; background: var(--line-strong); }
+
+  /* HERO CARD */
+  .hero-card {
+    position: relative;
+    background: linear-gradient(180deg, var(--surface) 0%, var(--surface-2) 100%);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    box-shadow: var(--shadow-card);
+  }
+  .hero-card-head {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: 18px;
+  }
+  .hero-card-head .label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    color: var(--text-mute);
+    text-transform: uppercase;
+  }
+  .hero-card-head .status {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 12px;
+    color: #22c55e;
+    font-weight: 600;
+  }
+  .hero-card-head .status::before {
+    content: ""; width: 7px; height: 7px; border-radius: 50%;
+    background: #22c55e; box-shadow: 0 0 0 3px rgba(34,197,94,0.18);
+  }
+
+  .visit-row {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 14px;
+    align-items: center;
+    padding: 14px 0;
+    border-top: 1px dashed var(--line);
+  }
+  .visit-row:first-of-type { border-top: 0; }
+  .visit-time {
+    font-family: 'Archivo'; font-weight: 800;
+    font-size: 15px;
+    color: var(--text);
+    width: 64px;
+  }
+  .visit-time small {
+    display: block;
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 500;
+    font-size: 10px;
+    color: var(--text-mute);
+    letter-spacing: 0.1em;
+  }
+  .visit-info .title { font-size: 14px; font-weight: 600; color: var(--text); }
+  .visit-info .meta { font-size: 12px; color: var(--text-dim); margin-top: 2px; }
+  .visit-status {
+    font-size: 11px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-family: 'JetBrains Mono', monospace;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .visit-status.done { background: rgba(34,197,94,0.12); color: #4ade80; }
+  .visit-status.now  { background: rgba(255,77,46,0.14); color: var(--accent-color); }
+  .visit-status.next { background: rgba(255,255,255,0.05); color: var(--text-dim); }
+
+  /* WHY */
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  @media (min-width: 880px) {
+    .why-grid { grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  }
+  .why-tile {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 22px 20px;
+    display: flex; flex-direction: column; gap: 14px;
+    min-height: 180px;
+    transition: transform .2s ease, border-color .2s ease, background .2s ease;
+  }
+  .why-tile:hover {
+    transform: translateY(-3px);
+    border-color: var(--line-strong);
+    background: var(--surface-2);
+  }
+  .why-tile .ico {
+    width: 38px; height: 38px;
+    border-radius: 10px;
+    background: rgba(255,77,46,0.12);
+    color: var(--accent-color);
+    display: grid; place-items: center;
+  }
+  .why-tile .stat {
+    font-family: 'Archivo'; font-weight: 900;
+    font-size: 28px;
+    letter-spacing: -0.03em;
+    line-height: 1;
+  }
+  .why-tile .name { font-weight: 600; font-size: 14px; }
+  .why-tile .desc { font-size: 13px; color: var(--text-dim); margin: 0; }
+
+  /* SERVICES */
+  .services {
+    background: var(--bg-2);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .svc-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  @media (min-width: 720px) { .svc-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1040px) { .svc-grid { grid-template-columns: repeat(3, 1fr); } }
+  .svc-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 26px;
+    display: flex; flex-direction: column; gap: 14px;
+    position: relative;
+    overflow: hidden;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .svc-card:hover { border-color: var(--line-strong); transform: translateY(-3px); }
+  .svc-card::before {
+    content: "";
+    position: absolute; inset: auto auto -40px -40px;
+    width: 120px; height: 120px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,77,46,0.08), transparent 70%);
+  }
+  .svc-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    color: var(--text-mute);
+  }
+  .svc-name {
+    font-family: 'Archivo'; font-weight: 800;
+    font-size: 22px;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin: 0;
+  }
+  .svc-desc { font-size: 14px; color: var(--text-dim); margin: 0; flex: 1; }
+  .svc-tags {
+    display: flex; flex-wrap: wrap; gap: 6px;
+    margin-top: 4px;
+  }
+  .svc-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    padding: 4px 8px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid var(--line);
+    color: var(--text-dim);
+    text-transform: uppercase;
+  }
+  .svc-tag.hot { color: var(--accent-color); border-color: rgba(255,77,46,0.3); background: rgba(255,77,46,0.06); }
+
+  /* HOW */
+  .how-grid {
+    display: grid;
+    gap: 18px;
+    grid-template-columns: 1fr;
+    position: relative;
+  }
+  @media (min-width: 880px) {
+    .how-grid { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .how-grid::before {
+      content: "";
+      position: absolute;
+      top: 36px; left: 8%; right: 8%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--line-strong), var(--line-strong), transparent);
+      z-index: 0;
+    }
+  }
+  .step {
+    position: relative;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 26px 24px 28px;
+    z-index: 1;
+  }
+  .step .num {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    background: var(--bg);
+    border: 1px solid var(--line-strong);
+    color: var(--accent-color);
+    font-family: 'Archivo'; font-weight: 900;
+    font-size: 18px;
+    margin-bottom: 18px;
+  }
+  .step h3 {
+    font-family: 'Archivo'; font-weight: 800;
+    font-size: 22px;
+    letter-spacing: -0.02em;
+    margin: 0 0 8px 0;
+    line-height: 1.1;
+  }
+  .step p { font-size: 14px; color: var(--text-dim); margin: 0; }
+
+  /* SERVICE AREA */
+  .area {
+    background: var(--bg-2);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .area-grid {
+    display: grid; gap: 36px;
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+  @media (min-width: 880px) { .area-grid { grid-template-columns: 1fr 1fr; gap: 56px; } }
+
+  .area-map-embed {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 1px solid var(--line);
+    aspect-ratio: 4/3;
+    width: 100%;
+  }
+  .area-map-embed iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border: 0;
+    filter: invert(90%) hue-rotate(180deg);
+  }
+
+  .area h2 { font-size: clamp(34px, 6vw, 56px); margin: 0 0 18px 0; }
+  .area p.lead { color: var(--text-dim); font-size: 17px; margin: 0 0 26px 0; }
+  .area-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px 18px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .area-list li {
+    font-size: 14px;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .area-list li::before {
+    content: "";
+    width: 5px; height: 5px; border-radius: 50%;
+    background: var(--accent-color);
+    flex-shrink: 0;
+  }
+
+  /* CONTACT BAND */
+  .contact-band {
+    background: var(--accent-color);
+    color: var(--accent-ink);
+    position: relative;
+    overflow: hidden;
+  }
+  .contact-band::before {
+    content: "";
+    position: absolute; inset: 0;
+    background-image:
+      repeating-linear-gradient(135deg, rgba(0,0,0,0.07) 0 2px, transparent 2px 14px);
+    pointer-events: none;
+  }
+  .contact-inner {
+    position: relative;
+    display: grid; gap: 28px;
+    grid-template-columns: 1fr;
+    align-items: center;
+    padding: 64px 0;
+  }
+  @media (min-width: 880px) {
+    .contact-inner { grid-template-columns: 1.4fr 1fr; gap: 48px; padding: 88px 0; }
+  }
+  .contact-inner h2 {
+    font-family: 'Archivo'; font-weight: 900;
+    font-size: clamp(34px, 6vw, 58px);
+    letter-spacing: -0.03em;
+    line-height: 0.95;
+    margin: 0 0 14px 0;
+    text-wrap: balance;
+  }
+  .contact-inner p {
+    margin: 0; opacity: 0.85;
+    font-size: 16px; max-width: 44ch;
+  }
+  .contact-phone {
+    background: rgba(0,0,0,0.18);
+    border: 1px solid rgba(0,0,0,0.25);
+    border-radius: var(--radius-lg);
+    padding: 26px;
+    display: grid; gap: 14px;
+  }
+  .contact-phone .ph-eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0.7;
+  }
+  .contact-phone .ph-number {
+    font-family: 'Archivo'; font-weight: 900;
+    font-size: clamp(28px, 5vw, 42px);
+    letter-spacing: -0.02em;
+    line-height: 1;
+    color: #fff;
+  }
+  .contact-phone .ph-cta {
+    display: inline-flex; align-items: center; justify-content: center;
+    gap: 10px;
+    padding: 16px 22px;
+    background: #0c0c0d;
+    color: #fff;
+    border-radius: 999px;
+    font-weight: 700;
+    transition: transform .15s ease, background .15s ease;
+  }
+  .contact-phone .ph-cta:hover { background: #000; transform: translateY(-2px); }
+
+  /* FOOTER */
+  footer {
+    background: var(--bg);
+    border-top: 1px solid var(--line);
+    padding: 36px 0 32px;
+  }
+  .foot {
+    display: flex; flex-direction: column; gap: 20px;
+    align-items: flex-start;
+  }
+  @media (min-width: 720px) {
+    .foot { flex-direction: row; align-items: center; justify-content: space-between; }
+  }
+  .foot-meta {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: var(--text-mute);
+    text-transform: uppercase;
+  }
+  .foot-trust { font-size: 12px; color: var(--text-dim); }
+
+  /* STICKY CALL BAR */
+  .call-bar {
+    position: fixed; bottom: 0; left: 0; right: 0;
+    z-index: 40;
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+    background: rgba(12,12,13,0.92);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-top: 1px solid var(--line);
+    display: flex; gap: 10px; align-items: center;
+  }
+  .call-bar .info {
+    flex: 1;
+    display: flex; flex-direction: column; gap: 2px;
+  }
+  .call-bar .info .l1 {
+    font-family: 'Archivo'; font-weight: 800; font-size: 15px;
+    letter-spacing: -0.01em;
+  }
+  .call-bar .info .l2 {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+  }
+  .call-bar .l2 .live {
+    display: inline-block; width: 6px; height: 6px;
+    border-radius: 50%; background: #22c55e;
+    box-shadow: 0 0 0 3px rgba(34,197,94,0.18);
+    margin-right: 6px; transform: translateY(-1px);
+  }
+  .call-bar .btn-primary { padding: 12px 18px; font-size: 14px; }
+  @media (min-width: 880px) { .call-bar { display: none; } }
+
+  /* SCROLL REVEAL */
+  .reveal { opacity: 0; transform: translateY(20px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand">
+      <div class="mark">M</div>
+      <div class="brand-name">Mobile Tire <span>Pro</span></div>
+    </a>
+    <a href="tel:5144056869" class="nav-cta">
+      <span class="icon" aria-hidden="true">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </span>
+      514-405-6869
+    </a>
+    <a href="tel:5144056869" class="nav-phone-min" aria-label="Call Mobile Tire Pro">
+      <span class="ring">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </span>
+      Call
+    </a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="hero-badge">
+        <span class="live"></span>
+        <span id="hero-badge-text">24 / 7 · Available Now in Calgary</span>
+      </div>
+      <h1 class="display">
+        Tires <span class="accent">where you are.</span><br/>
+        <span class="stroke">Any tire.</span> Any hour.
+      </h1>
+      <p class="hero-sub">
+        Mobile Tire Pro is a family-run, fully licensed Calgary tire service. We bring the shop to your driveway, your office, or the shoulder of Deerfoot Trail — day or night.
+      </p>
+      <div class="cta-row">
+        <a href="tel:5144056869" class="btn btn-primary">
+          <span class="icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </span>
+          Call 514-405-6869
+        </a>
+        <a href="#services" class="btn btn-ghost">
+          See services
+          <span class="icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </span>
+        </a>
+      </div>
+      <div class="hero-trust">
+        <span>Licensed &amp; insured</span>
+        <span class="div"></span>
+        <span>Family owned</span>
+        <span class="div"></span>
+        <span>Calgary &amp; area</span>
+      </div>
+    </div>
+
+    <!-- Dynamic dispatch card -->
+    <div class="hero-card" aria-hidden="true">
+      <div class="hero-card-head">
+        <div class="label" id="card-date-label">Loading...</div>
+        <div class="status">Tech on the road</div>
+      </div>
+      <div class="visit-row">
+        <div class="visit-time" id="vt1">--<small id="vm1">--</small></div>
+        <div class="visit-info">
+          <div class="title">Seasonal swap · Bowness</div>
+          <div class="meta">Set of 4 · 45 min</div>
+        </div>
+        <div class="visit-status" id="vs1">--</div>
+      </div>
+      <div class="visit-row">
+        <div class="visit-time" id="vt2">--<small id="vm2">--</small></div>
+        <div class="visit-info">
+          <div class="title">Flat repair · 17 Ave SW</div>
+          <div class="meta">On-site patch · 25 min</div>
+        </div>
+        <div class="visit-status" id="vs2">--</div>
+      </div>
+      <div class="visit-row">
+        <div class="visit-time" id="vt3">--<small id="vm3">--</small></div>
+        <div class="visit-info">
+          <div class="title">Mount &amp; balance · Mahogany</div>
+          <div class="meta">Driveway · 60 min</div>
+        </div>
+        <div class="visit-status" id="vs3">--</div>
+      </div>
+      <div class="visit-row">
+        <div class="visit-time" id="vt4">--<small id="vm4">--</small></div>
+        <div class="visit-info">
+          <div class="title">TPMS reset · Beltline</div>
+          <div class="meta">Parking garage · 20 min</div>
+        </div>
+        <div class="visit-status" id="vs4">--</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"><span class="dot"></span>Why Mobile Tire Pro</div>
+      <h2 class="display">Built for Calgary drivers who don't have time to sit in a shop.</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-tile reveal">
+        <div class="ico">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        </div>
+        <div class="stat">24/7</div>
+        <div class="name">Always Open</div>
+        <p class="desc">Snowstorm at 2 AM, flat before a 6 AM flight — we answer the phone.</p>
+      </div>
+      <div class="why-tile reveal">
+        <div class="ico">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h2l2-7h11l2 7h2"/><circle cx="8" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+        </div>
+        <div class="stat">0 km</div>
+        <div class="name">We come to you</div>
+        <p class="desc">Driveway, office lot, parkade, side of the road — same fully-equipped van.</p>
+      </div>
+      <div class="why-tile reveal">
+        <div class="ico">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+        </div>
+        <div class="stat">100%</div>
+        <div class="name">Licensed &amp; Insured</div>
+        <p class="desc">Fully covered, by-the-book service. Torque specs followed every time.</p>
+      </div>
+      <div class="why-tile reveal">
+        <div class="ico">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+        </div>
+        <div class="stat">~45<small style="font-size:14px;color:var(--text-dim);font-weight:700;"> min</small></div>
+        <div class="name">Fast Response</div>
+        <p class="desc">Typical on-site arrival in under an hour anywhere in metro Calgary.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"><span class="dot"></span>What we do</div>
+      <h2 class="display">Full-service mobile tire shop.<br/>No tow truck required.</h2>
+      <p>Whether it's the spring swap you keep putting off or a screw in your sidewall on the QEII, we handle it on-site with shop-grade equipment.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc-card reveal">
+        <div class="svc-num">01 / Seasonal</div>
+        <h3 class="svc-name">Seasonal Tire Swaps</h3>
+        <p class="svc-desc">Winter on, summer off — at your home or workplace. We torque to spec and check pressures on all four corners.</p>
+        <div class="svc-tags">
+          <span class="svc-tag hot">Most booked</span>
+          <span class="svc-tag">~45 min</span>
+        </div>
+      </article>
+      <article class="svc-card reveal">
+        <div class="svc-num">02 / Repair</div>
+        <h3 class="svc-name">Flat Tire Repair</h3>
+        <p class="svc-desc">Plug-and-patch repairs done right, on-site. We inspect for sidewall damage and won't repair what shouldn't be repaired.</p>
+        <div class="svc-tags">
+          <span class="svc-tag">~25 min</span>
+          <span class="svc-tag">Warrantied</span>
+        </div>
+      </article>
+      <article class="svc-card reveal">
+        <div class="svc-num">03 / Install</div>
+        <h3 class="svc-name">Mount &amp; Balance</h3>
+        <p class="svc-desc">New tires on rims, balanced with road-force-ready precision. Old tires recycled responsibly — no leftover rubber in your garage.</p>
+        <div class="svc-tags">
+          <span class="svc-tag">Per tire</span>
+          <span class="svc-tag">Up to 22"</span>
+        </div>
+      </article>
+      <article class="svc-card reveal">
+        <div class="svc-num">04 / Sensors</div>
+        <h3 class="svc-name">TPMS Service</h3>
+        <p class="svc-desc">Diagnose, reset, or replace tire pressure sensors. We carry common OEM-grade sensors in the van for same-visit fixes.</p>
+        <div class="svc-tags">
+          <span class="svc-tag">Diagnostic</span>
+          <span class="svc-tag">Sensor stock</span>
+        </div>
+      </article>
+      <article class="svc-card reveal">
+        <div class="svc-num">05 / Emergency</div>
+        <h3 class="svc-name">Emergency Roadside</h3>
+        <p class="svc-desc">Stranded with a flat? Send your location and we'll roll. Available overnight, weekends and holidays — no surcharge surprises.</p>
+        <div class="svc-tags">
+          <span class="svc-tag hot">24/7</span>
+          <span class="svc-tag">Live dispatch</span>
+        </div>
+      </article>
+      <article class="svc-card reveal">
+        <div class="svc-num">06 / Fleet</div>
+        <h3 class="svc-name">Fleet &amp; Commercial</h3>
+        <p class="svc-desc">Multiple vehicles at one site? We schedule rolling visits so your team keeps moving. Invoiced billing available.</p>
+        <div class="svc-tags">
+          <span class="svc-tag">By quote</span>
+          <span class="svc-tag">Scheduled</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"><span class="dot"></span>How it works</div>
+      <h2 class="display">Three steps. Zero waiting rooms.</h2>
+    </div>
+    <div class="how-grid">
+      <div class="step reveal">
+        <div class="num">1</div>
+        <h3>Book</h3>
+        <p>One call to 514-405-6869. Tell us the vehicle, the issue, and where you'll be. We'll quote on the spot and lock in a time window.</p>
+      </div>
+      <div class="step reveal">
+        <div class="num">2</div>
+        <h3>We come to you</h3>
+        <p>Our van rolls up with the jacks, the balancer, the torque wrench and the sensors. You keep working, parenting, or sleeping.</p>
+      </div>
+      <div class="step reveal">
+        <div class="num">3</div>
+        <h3>Done</h3>
+        <p>Tires installed, torqued, pressures set, area swept. Pay by card or e-transfer. You drive away on the same patch of pavement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE AREA -->
+<section class="area" id="area">
+  <div class="wrap area-grid">
+    <div class="reveal">
+      <div class="eyebrow" style="margin-bottom:16px;"><span class="dot"></span>Service area</div>
+      <h2 class="display">Calgary &amp; surrounding communities.</h2>
+      <p class="lead">From the inner city to the new builds out south, we cover the whole metro and out to the bedroom communities. If you're not sure — call. We probably do.</p>
+      <ul class="area-list">
+        <li>Downtown &amp; Beltline</li>
+        <li>NW &amp; Bowness</li>
+        <li>NE &amp; Airport area</li>
+        <li>SW &amp; Mount Royal</li>
+        <li>SE &amp; Mahogany</li>
+        <li>Airdrie</li>
+        <li>Cochrane</li>
+        <li>Okotoks</li>
+        <li>Chestermere</li>
+        <li>Strathmore</li>
+      </ul>
+    </div>
+    <div class="area-map-embed reveal">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d160759.1438864782!2d-114.27230544999999!3d51.02757975!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x537170039f843fd5%3A0x266d3bb1b652b63a!2sCalgary%2C%20AB!5e0!3m2!1sen!2sca!4v1716666600000!5m2!1sen!2sca"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Calgary service area map">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT BAND -->
+<section class="contact-band" id="contact">
+  <div class="wrap contact-inner">
+    <div>
+      <h2>Need tires now?<br/>We're already up.</h2>
+      <p>One number gets you a real human, any hour of the day. No call center, no ticket queue, no waiting until Monday.</p>
+    </div>
+    <div class="contact-phone">
+      <div class="ph-eyebrow">Dispatch · 24 / 7</div>
+      <div class="ph-number">514-405-6869</div>
+      <a href="tel:5144056869" class="ph-cta">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call now
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap foot">
+    <div style="display:flex; align-items:center; gap:12px;">
+      <div class="brand">
+        <div class="mark">M</div>
+        <div class="brand-name">Mobile Tire <span>Pro</span></div>
+      </div>
+    </div>
+    <div class="foot-trust">Family-owned · Licensed &amp; insured · Serving Calgary and area</div>
+    <div class="foot-meta" id="footer-year">© 2026 Mobile Tire Pro Calgary</div>
+  </div>
+</footer>
+
+<!-- STICKY CALL BAR -->
+<div class="call-bar" id="callBar">
+  <div class="info">
+    <div class="l1">514-405-6869</div>
+    <div class="l2"><span class="live"></span>Available now · 24/7</div>
+  </div>
+  <a href="tel:5144056869" class="btn btn-primary">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Call
+  </a>
+</div>
+
+<script>
+  // ---------- Dynamic date & dispatch card ----------
+  (function() {
+    const now = new Date();
+
+    // Card header date label
+    const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    const days = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+    document.getElementById('card-date-label').textContent =
+      days[now.getDay()] + ' · ' + months[now.getMonth()] + ' ' + now.getDate();
+
+    // Footer year
+    document.getElementById('footer-year').textContent =
+      '© ' + now.getFullYear() + ' Mobile Tire Pro Calgary';
+
+    // Build 4 visit time slots relative to current time
+    // Slots: current-4.5h, current-2h, current+1.5h, current+3.5h
+    const offsets = [-270, -120, 90, 210]; // minutes from now
+    const jobs = [
+      { title: 'Seasonal swap · Bowness', meta: 'Set of 4 · 45 min' },
+      { title: 'Flat repair · 17 Ave SW', meta: 'On-site patch · 25 min' },
+      { title: 'Mount & balance · Mahogany', meta: 'Driveway · 60 min' },
+      { title: 'TPMS reset · Beltline', meta: 'Parking garage · 20 min' }
+    ];
+
+    offsets.forEach(function(offset, i) {
+      const slotTime = new Date(now.getTime() + offset * 60000);
+      let hours = slotTime.getHours();
+      const mins = slotTime.getMinutes();
+      const ampm = hours >= 12 ? 'PM' : 'AM';
+      hours = hours % 12 || 12;
+      const display = hours + ':' + (mins < 10 ? '0' + mins : mins);
+
+      const vtEl = document.getElementById('vt' + (i+1));
+      const vmEl = document.getElementById('vm' + (i+1));
+      const vsEl = document.getElementById('vs' + (i+1));
+
+      vtEl.childNodes[0].nodeValue = display;
+      vmEl.textContent = ampm;
+
+      if (offset < -60) {
+        vsEl.textContent = 'Done';
+        vsEl.className = 'visit-status done';
+      } else if (offset < 30) {
+        vsEl.textContent = 'On site';
+        vsEl.className = 'visit-status now';
+      } else if (offset < 120) {
+        vsEl.textContent = 'Next';
+        vsEl.className = 'visit-status next';
+      } else {
+        vsEl.textContent = 'Scheduled';
+        vsEl.className = 'visit-status next';
+      }
+    });
+  })();
+
+  // ---------- Scroll reveal ----------
+  const io = new IntersectionObserver(function(entries) {
+    entries.forEach(function(e) {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(function(el) { io.observe(el); });
+</script>
+
+</body>
+</html>
